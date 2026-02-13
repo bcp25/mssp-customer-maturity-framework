@@ -1,0 +1,10 @@
+Contact: mailto:bryant.pritchard@outlook.com
+Preferred-Languages: en
+Canonical: https://msspcustomermaturity.com/.well-known/security.txt
+Expires: 2027-02-13T00:00:00.000Z
+Acknowledgments: https://msspcustomermaturity.com/
+
+# Security Policy
+# This site is a static informational resource about the MSSP Customer Maturity Framework
+# For security concerns related to this website, contact the email above
+# For framework-related inquiries, use the same contact
